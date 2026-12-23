@@ -1,4 +1,5 @@
 import json
+import os
 import re
 import time
 import requests
@@ -23,7 +24,7 @@ llm = ChatOllama(
 
 # ---------------- NEWS FETCHER TOOL ----------------
 
-NEWSAPI_KEY = "de6ecf14773c4f7b867c9b701302f5dd"  # https://newsapi.org — free tier works
+NEWSAPI_KEY = os.getenv("NEWSAPI_KEY", "")  # https://newsapi.org — set NEWSAPI_KEY env var
 
 def fetch_news(query: str, max_articles: int = 5) -> list[dict]:
     """Fetch news articles from NewsAPI for a given query."""

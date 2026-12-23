@@ -1,4 +1,5 @@
 import json
+import os
 import re
 import firebase_admin
 from firebase_admin import credentials, firestore
@@ -596,7 +597,7 @@ def search_world_news(query: str, max_articles: int = 5) -> str:
     """
     print(f"  [tool] search_world_news called with query: {query}")
     
-    NEWSAPI_KEY = "de6ecf14773c4f7b867c9b701302f5dd"
+    NEWSAPI_KEY = os.getenv("NEWSAPI_KEY", "")
     url = "https://newsapi.org/v2/everything"
     params = {
         "q": query,
