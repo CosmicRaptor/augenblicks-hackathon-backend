@@ -1,0 +1,122 @@
+[
+    {
+        "id": "suez",
+        "name": "Suez Canal",
+        "type": "canal",
+        "lat": 30.0444,
+        "lng": 32.5498,
+        "global_trade_share": 12,
+        "risk_score": 65,
+        "status": "operational"
+    },
+    {
+        "id": "panama",
+        "name": "Panama Canal",
+        "type": "canal",
+        "lat": 9.1012,
+        "lng": -79.4023,
+        "global_trade_share": 5,
+        "risk_score": 40,
+        "status": "operational"
+    },
+    {
+        "id": "malacca",
+        "name": "Strait of Malacca",
+        "type": "strait",
+        "lat": 2.5,
+        "lng": 101,
+        "global_trade_share": 25,
+        "risk_score": 45,
+        "status": "operational"
+    },
+    {
+        "id": "hormuz",
+        "name": "Strait of Hormuz",
+        "type": "strait",
+        "lat": 26.5667,
+        "lng": 56.25,
+        "global_oil_share": 21,
+        "risk_score": 100,
+        "status": "closed"
+    },
+    {
+        "id": "bab_el_mandeb",
+        "name": "Bab el-Mandeb",
+        "type": "strait",
+        "lat": 12.6,
+        "lng": 43.3,
+        "global_trade_share": 9,
+        "risk_score": 72,
+        "status": "high_risk"
+    },
+    {
+        "id": "gibraltar",
+        "name": "Strait of Gibraltar",
+        "type": "strait",
+        "lat": 36.1408,
+        "lng": -5.3536,
+        "global_trade_share": 6,
+        "risk_score": 30,
+        "status": "operational"
+    },
+    {
+        "id": "bosporus",
+        "name": "Bosporus Strait",
+        "type": "strait",
+        "lat": 41.0082,
+        "lng": 28.9784,
+        "global_trade_share": 3,
+        "risk_score": 50,
+        "status": "operational"
+    },
+    {
+        "id": "taiwan",
+        "name": "Taiwan Strait",
+        "type": "strait",
+        "lat": 23.6978,
+        "lng": 120.9605,
+        "global_trade_share": 18,
+        "risk_score": 70,
+        "status": "high_risk"
+    },
+    {
+        "id": "baltic",
+        "name": "Baltic Sea Routes",
+        "type": "sea",
+        "lat": 56,
+        "lng": 18,
+        "global_trade_share": 4,
+        "risk_score": 45,
+        "status": "operational"
+    },
+    {
+        "id": "cape_good_hope",
+        "name": "Cape of Good Hope",
+        "type": "route",
+        "lat": -34.3568,
+        "lng": 18.474,
+        "global_trade_share": 6,
+        "risk_score": 30,
+        "status": "operational"
+    },
+    {
+        "id": "black_sea",
+        "name": "Black Sea Corridor",
+        "type": "corridor",
+        "lat": 44,
+        "lng": 36,
+        "global_trade_share": 4,
+        "risk_score": 85,
+        "status": "closed"
+    },
+    {
+        "id": "bering",
+        "name": "Bering Strait",
+        "type": "strait",
+        "lat": 65.7,
+        "lng": -168,
+        "global_trade_share": 2,
+        "risk_score": 25,
+        "status": "operational"
+    }
+]

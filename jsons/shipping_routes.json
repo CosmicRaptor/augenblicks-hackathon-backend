@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "route_0",
+    "name": "vancouver-losangeles shipping route",
+    "from_port": "vancouver",
+    "to_port": "losangeles",
+    "distance_km": 17634,
+    "avg_transit_days": 25,
+    "cargo_volume_teu": 21537092,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -41.35748197110445,
+        "lng": 166.76594716615563
+      },
+      {
+        "lat": -2.295662911925163,
+        "lng": 126.76990061760597
+      }
+    ]
+  },
+  {
+    "id": "route_1",
+    "name": "vancouver-balboa shipping route",
+    "from_port": "vancouver",
+    "to_port": "balboa",
+    "distance_km": 18045,
+    "avg_transit_days": 18,
+    "cargo_volume_teu": 11677374,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -49.12153930324132,
+        "lng": -141.49874585829548
+      },
+      {
+        "lat": 55.89051152438989,
+        "lng": -132.46988058193202
+      }
+    ]
+  },
+  {
+    "id": "route_2",
+    "name": "shanghai-santos shipping route",
+    "from_port": "shanghai",
+    "to_port": "santos",
+    "distance_km": 8103,
+    "avg_transit_days": 35,
+    "cargo_volume_teu": 22838645,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 54.60901416595597,
+        "lng": 102.03505802876265
+      },
+      {
+        "lat": -14.491871494206862,
+        "lng": 80.5176777218013
+      }
+    ]
+  },
+  {
+    "id": "route_3",
+    "name": "newyork-singapore shipping route",
+    "from_port": "newyork",
+    "to_port": "singapore",
+    "distance_km": 15459,
+    "avg_transit_days": 20,
+    "cargo_volume_teu": 24375230,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 52.557272381002406,
+        "lng": -141.0218136607571
+      },
+      {
+        "lat": -37.6115322398618,
+        "lng": -65.66576636316617
+      }
+    ]
+  },
+  {
+    "id": "route_4",
+    "name": "balboa-newyork shipping route",
+    "from_port": "balboa",
+    "to_port": "newyork",
+    "distance_km": 10549,
+    "avg_transit_days": 15,
+    "cargo_volume_teu": 8972927,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 23.868366761667247,
+        "lng": 74.57088254224155
+      },
+      {
+        "lat": -54.64437973786842,
+        "lng": -66.80685593149049
+      }
+    ]
+  },
+  {
+    "id": "route_5",
+    "name": "losangeles-vancouver shipping route",
+    "from_port": "losangeles",
+    "to_port": "vancouver",
+    "distance_km": 10307,
+    "avg_transit_days": 9,
+    "cargo_volume_teu": 7809774,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -22.410558025897302,
+        "lng": -73.83306579149826
+      },
+      {
+        "lat": -28.345090606498452,
+        "lng": -8.107276523915885
+      }
+    ]
+  },
+  {
+    "id": "route_6",
+    "name": "newyork-rotterdam shipping route",
+    "from_port": "newyork",
+    "to_port": "rotterdam",
+    "distance_km": 16003,
+    "avg_transit_days": 33,
+    "cargo_volume_teu": 24011803,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 42.9303710047314,
+        "lng": -176.88373669619472
+      },
+      {
+        "lat": 5.332582123698515,
+        "lng": 39.64909679139393
+      }
+    ]
+  },
+  {
+    "id": "route_7",
+    "name": "hamburg-manzanillo shipping route",
+    "from_port": "hamburg",
+    "to_port": "manzanillo",
+    "distance_km": 8490,
+    "avg_transit_days": 5,
+    "cargo_volume_teu": 12131330,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -33.00733716143555,
+        "lng": -69.4060585547987
+      },
+      {
+        "lat": 8.95088900604253,
+        "lng": 1.2272982794951588
+      }
+    ]
+  },
+  {
+    "id": "route_8",
+    "name": "manzanillo-longbeach shipping route",
+    "from_port": "manzanillo",
+    "to_port": "longbeach",
+    "distance_km": 19420,
+    "avg_transit_days": 12,
+    "cargo_volume_teu": 14116826,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -5.610473920871478,
+        "lng": -63.00062515647561
+      },
+      {
+        "lat": -43.829156513733174,
+        "lng": -62.82577269166012
+      }
+    ]
+  },
+  {
+    "id": "route_9",
+    "name": "dubai-vancouver shipping route",
+    "from_port": "dubai",
+    "to_port": "vancouver",
+    "distance_km": 7901,
+    "avg_transit_days": 30,
+    "cargo_volume_teu": 8035419,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 38.9214114836668,
+        "lng": -163.81391340870206
+      },
+      {
+        "lat": 22.113403760190437,
+        "lng": 1.4050147788296954
+      }
+    ]
+  },
+  {
+    "id": "route_10",
+    "name": "dubai-santos shipping route",
+    "from_port": "dubai",
+    "to_port": "santos",
+    "distance_km": 10427,
+    "avg_transit_days": 35,
+    "cargo_volume_teu": 11394143,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 20.24304759369599,
+        "lng": -55.14603137479456
+      },
+      {
+        "lat": 27.767479962956884,
+        "lng": 53.564631138998806
+      }
+    ]
+  },
+  {
+    "id": "route_11",
+    "name": "santos-vancouver shipping route",
+    "from_port": "santos",
+    "to_port": "vancouver",
+    "distance_km": 6164,
+    "avg_transit_days": 20,
+    "cargo_volume_teu": 6431255,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -29.292509659749587,
+        "lng": -100.61933800924406
+      },
+      {
+        "lat": 55.40846774114331,
+        "lng": -129.78451554491863
+      }
+    ]
+  },
+  {
+    "id": "route_12",
+    "name": "colombo-longbeach shipping route",
+    "from_port": "colombo",
+    "to_port": "longbeach",
+    "distance_km": 16720,
+    "avg_transit_days": 28,
+    "cargo_volume_teu": 5487651,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -10.284605478607652,
+        "lng": 95.92052677488914
+      },
+      {
+        "lat": 3.110874312505331,
+        "lng": 65.55303350679253
+      }
+    ]
+  },
+  {
+    "id": "route_13",
+    "name": "durban-shanghai shipping route",
+    "from_port": "durban",
+    "to_port": "shanghai",
+    "distance_km": 10967,
+    "avg_transit_days": 35,
+    "cargo_volume_teu": 22748604,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -56.553600305688065,
+        "lng": 100.37225280796235
+      },
+      {
+        "lat": 9.681202529243365,
+        "lng": 72.91718422529505
+      }
+    ]
+  },
+  {
+    "id": "route_14",
+    "name": "colombo-busan shipping route",
+    "from_port": "colombo",
+    "to_port": "busan",
+    "distance_km": 16160,
+    "avg_transit_days": 5,
+    "cargo_volume_teu": 20741158,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 23.500938209353038,
+        "lng": -68.86914862107606
+      },
+      {
+        "lat": -20.98649431055179,
+        "lng": -98.69436029208977
+      }
+    ]
+  },
+  {
+    "id": "route_15",
+    "name": "hamburg-losangeles shipping route",
+    "from_port": "hamburg",
+    "to_port": "losangeles",
+    "distance_km": 12288,
+    "avg_transit_days": 13,
+    "cargo_volume_teu": 18333657,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 35.80627349062742,
+        "lng": -55.61383423737321
+      },
+      {
+        "lat": -13.803411070780996,
+        "lng": -40.28479715477772
+      }
+    ]
+  },
+  {
+    "id": "route_16",
+    "name": "mumbai-longbeach shipping route",
+    "from_port": "mumbai",
+    "to_port": "longbeach",
+    "distance_km": 6551,
+    "avg_transit_days": 7,
+    "cargo_volume_teu": 8918878,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -10.652634558990378,
+        "lng": 38.71075883532106
+      },
+      {
+        "lat": -11.90122024142547,
+        "lng": -121.5390305848412
+      }
+    ]
+  },
+  {
+    "id": "route_17",
+    "name": "shanghai-rotterdam shipping route",
+    "from_port": "shanghai",
+    "to_port": "rotterdam",
+    "distance_km": 14504,
+    "avg_transit_days": 34,
+    "cargo_volume_teu": 14358063,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -21.224954105318517,
+        "lng": -83.58894843542475
+      },
+      {
+        "lat": 41.82514036227913,
+        "lng": -32.67294252756963
+      }
+    ]
+  },
+  {
+    "id": "route_18",
+    "name": "colombo-balboa shipping route",
+    "from_port": "colombo",
+    "to_port": "balboa",
+    "distance_km": 4158,
+    "avg_transit_days": 24,
+    "cargo_volume_teu": 13797763,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 42.96840304119647,
+        "lng": -155.32167995727332
+      },
+      {
+        "lat": -56.128141771868684,
+        "lng": 169.74383241935936
+      }
+    ]
+  },
+  {
+    "id": "route_19",
+    "name": "losangeles-santos shipping route",
+    "from_port": "losangeles",
+    "to_port": "santos",
+    "distance_km": 12286,
+    "avg_transit_days": 20,
+    "cargo_volume_teu": 24451381,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -42.73314696872061,
+        "lng": 126.5988762659697
+      },
+      {
+        "lat": -45.739125155399265,
+        "lng": -142.78123686755762
+      }
+    ]
+  },
+  {
+    "id": "route_20",
+    "name": "santos-longbeach shipping route",
+    "from_port": "santos",
+    "to_port": "longbeach",
+    "distance_km": 14284,
+    "avg_transit_days": 27,
+    "cargo_volume_teu": 20816572,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -9.397810092860496,
+        "lng": -119.72088710459477
+      },
+      {
+        "lat": 56.59415243082762,
+        "lng": 3.3485238656612353
+      }
+    ]
+  },
+  {
+    "id": "route_21",
+    "name": "rotterdam-manzanillo shipping route",
+    "from_port": "rotterdam",
+    "to_port": "manzanillo",
+    "distance_km": 9522,
+    "avg_transit_days": 14,
+    "cargo_volume_teu": 7114310,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 55.75246792257062,
+        "lng": -34.329325541520774
+      },
+      {
+        "lat": 18.52591389718806,
+        "lng": 40.54652711661359
+      }
+    ]
+  },
+  {
+    "id": "route_22",
+    "name": "manzanillo-dubai shipping route",
+    "from_port": "manzanillo",
+    "to_port": "dubai",
+    "distance_km": 7276,
+    "avg_transit_days": 21,
+    "cargo_volume_teu": 10876926,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 2.7897584075589634,
+        "lng": -150.34469641840423
+      },
+      {
+        "lat": -40.487276174589525,
+        "lng": 126.64491616460145
+      }
+    ]
+  },
+  {
+    "id": "route_23",
+    "name": "shanghai-losangeles shipping route",
+    "from_port": "shanghai",
+    "to_port": "losangeles",
+    "distance_km": 18980,
+    "avg_transit_days": 18,
+    "cargo_volume_teu": 16277325,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 35.50888346526317,
+        "lng": -76.28661144307881
+      },
+      {
+        "lat": 44.87779486132082,
+        "lng": -80.6993507006495
+      }
+    ]
+  },
+  {
+    "id": "route_24",
+    "name": "newyork-losangeles shipping route",
+    "from_port": "newyork",
+    "to_port": "losangeles",
+    "distance_km": 11464,
+    "avg_transit_days": 29,
+    "cargo_volume_teu": 8207250,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 24.676483475795578,
+        "lng": -108.78456009265034
+      },
+      {
+        "lat": 45.147781411236224,
+        "lng": -109.56050645042656
+      }
+    ]
+  },
+  {
+    "id": "route_25",
+    "name": "mumbai-rotterdam shipping route",
+    "from_port": "mumbai",
+    "to_port": "rotterdam",
+    "distance_km": 19072,
+    "avg_transit_days": 18,
+    "cargo_volume_teu": 4009861,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -3.8719232267572252,
+        "lng": 61.968259995478036
+      },
+      {
+        "lat": -16.213493079924376,
+        "lng": 166.5436237608031
+      }
+    ]
+  },
+  {
+    "id": "route_26",
+    "name": "balboa-newyork shipping route",
+    "from_port": "balboa",
+    "to_port": "newyork",
+    "distance_km": 11249,
+    "avg_transit_days": 14,
+    "cargo_volume_teu": 15913135,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -57.974981178957144,
+        "lng": -7.500881874500891
+      },
+      {
+        "lat": -1.323809357550644,
+        "lng": -112.94342852672656
+      }
+    ]
+  },
+  {
+    "id": "route_27",
+    "name": "vancouver-colombo shipping route",
+    "from_port": "vancouver",
+    "to_port": "colombo",
+    "distance_km": 17403,
+    "avg_transit_days": 25,
+    "cargo_volume_teu": 21058527,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -48.27006984618321,
+        "lng": 64.84650999942366
+      },
+      {
+        "lat": 43.86107066589429,
+        "lng": -64.35800201351931
+      }
+    ]
+  },
+  {
+    "id": "route_28",
+    "name": "newyork-shanghai shipping route",
+    "from_port": "newyork",
+    "to_port": "shanghai",
+    "distance_km": 5926,
+    "avg_transit_days": 11,
+    "cargo_volume_teu": 18567878,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 28.30388306807754,
+        "lng": 130.8567742434496
+      },
+      {
+        "lat": -41.21541872365337,
+        "lng": 174.9275680439041
+      }
+    ]
+  },
+  {
+    "id": "route_29",
+    "name": "balboa-rotterdam shipping route",
+    "from_port": "balboa",
+    "to_port": "rotterdam",
+    "distance_km": 14855,
+    "avg_transit_days": 13,
+    "cargo_volume_teu": 22898207,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 45.16825272706406,
+        "lng": 111.07213885390325
+      },
+      {
+        "lat": -53.061228239005096,
+        "lng": 112.61896561818236
+      }
+    ]
+  },
+  {
+    "id": "route_30",
+    "name": "newyork-rotterdam shipping route",
+    "from_port": "newyork",
+    "to_port": "rotterdam",
+    "distance_km": 15918,
+    "avg_transit_days": 25,
+    "cargo_volume_teu": 22282430,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -18.484057923535637,
+        "lng": -43.491528925946795
+      },
+      {
+        "lat": 3.0717378657665293,
+        "lng": 73.53750248328197
+      }
+    ]
+  },
+  {
+    "id": "route_31",
+    "name": "busan-shanghai shipping route",
+    "from_port": "busan",
+    "to_port": "shanghai",
+    "distance_km": 15122,
+    "avg_transit_days": 23,
+    "cargo_volume_teu": 11810437,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 47.33248692948969,
+        "lng": 21.59411651564926
+      },
+      {
+        "lat": 17.40004684732564,
+        "lng": 80.07128251797639
+      }
+    ]
+  },
+  {
+    "id": "route_32",
+    "name": "shanghai-santos shipping route",
+    "from_port": "shanghai",
+    "to_port": "santos",
+    "distance_km": 4058,
+    "avg_transit_days": 13,
+    "cargo_volume_teu": 22122400,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -21.145170462807812,
+        "lng": -2.6333131546228685
+      },
+      {
+        "lat": -57.24677338627795,
+        "lng": 161.36981891274723
+      }
+    ]
+  },
+  {
+    "id": "route_33",
+    "name": "mumbai-shanghai shipping route",
+    "from_port": "mumbai",
+    "to_port": "shanghai",
+    "distance_km": 11497,
+    "avg_transit_days": 15,
+    "cargo_volume_teu": 23876212,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 40.52519783885805,
+        "lng": -7.331132912315127
+      },
+      {
+        "lat": -44.0041915256057,
+        "lng": -66.14764210626724
+      }
+    ]
+  },
+  {
+    "id": "route_34",
+    "name": "losangeles-busan shipping route",
+    "from_port": "losangeles",
+    "to_port": "busan",
+    "distance_km": 17234,
+    "avg_transit_days": 22,
+    "cargo_volume_teu": 3419928,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -44.02408821728341,
+        "lng": -81.83169664770648
+      },
+      {
+        "lat": 25.854362623211884,
+        "lng": -89.27549886608165
+      }
+    ]
+  },
+  {
+    "id": "route_35",
+    "name": "hamburg-durban shipping route",
+    "from_port": "hamburg",
+    "to_port": "durban",
+    "distance_km": 9429,
+    "avg_transit_days": 13,
+    "cargo_volume_teu": 22591172,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -51.41830949029603,
+        "lng": -35.75861969386088
+      },
+      {
+        "lat": -47.45479616476334,
+        "lng": 84.52263444490268
+      }
+    ]
+  },
+  {
+    "id": "route_36",
+    "name": "balboa-manzanillo shipping route",
+    "from_port": "balboa",
+    "to_port": "manzanillo",
+    "distance_km": 17906,
+    "avg_transit_days": 26,
+    "cargo_volume_teu": 4750522,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -27.799820156524277,
+        "lng": -166.7395185433748
+      },
+      {
+        "lat": 35.879358357562424,
+        "lng": 167.67465253900804
+      }
+    ]
+  },
+  {
+    "id": "route_37",
+    "name": "singapore-losangeles shipping route",
+    "from_port": "singapore",
+    "to_port": "losangeles",
+    "distance_km": 14261,
+    "avg_transit_days": 34,
+    "cargo_volume_teu": 12831039,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 39.8615288743875,
+        "lng": -53.54944909549208
+      },
+      {
+        "lat": -16.985313727698113,
+        "lng": -108.40722019987038
+      }
+    ]
+  },
+  {
+    "id": "route_38",
+    "name": "vancouver-rotterdam shipping route",
+    "from_port": "vancouver",
+    "to_port": "rotterdam",
+    "distance_km": 5539,
+    "avg_transit_days": 29,
+    "cargo_volume_teu": 18775385,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 28.417166466558655,
+        "lng": 93.35870966667437
+      },
+      {
+        "lat": -28.591211630274522,
+        "lng": -43.515093565991066
+      }
+    ]
+  },
+  {
+    "id": "route_39",
+    "name": "newyork-longbeach shipping route",
+    "from_port": "newyork",
+    "to_port": "longbeach",
+    "distance_km": 14497,
+    "avg_transit_days": 5,
+    "cargo_volume_teu": 9305019,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 16.970593334500933,
+        "lng": -176.72390219798828
+      },
+      {
+        "lat": -55.2287263764951,
+        "lng": 3.095385350771835
+      }
+    ]
+  },
+  {
+    "id": "route_40",
+    "name": "hamburg-dubai shipping route",
+    "from_port": "hamburg",
+    "to_port": "dubai",
+    "distance_km": 12944,
+    "avg_transit_days": 24,
+    "cargo_volume_teu": 23151493,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -47.64115071446132,
+        "lng": 156.98221679113175
+      },
+      {
+        "lat": 47.39573596680961,
+        "lng": -62.18501627815729
+      }
+    ]
+  },
+  {
+    "id": "route_41",
+    "name": "longbeach-newyork shipping route",
+    "from_port": "longbeach",
+    "to_port": "newyork",
+    "distance_km": 18539,
+    "avg_transit_days": 16,
+    "cargo_volume_teu": 20706530,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -23.275470645755306,
+        "lng": 34.36919130796238
+      },
+      {
+        "lat": -33.943988026079126,
+        "lng": -39.817982476981655
+      }
+    ]
+  },
+  {
+    "id": "route_42",
+    "name": "hamburg-rotterdam shipping route",
+    "from_port": "hamburg",
+    "to_port": "rotterdam",
+    "distance_km": 6639,
+    "avg_transit_days": 11,
+    "cargo_volume_teu": 17105376,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 56.79778767044337,
+        "lng": 121.07196176761988
+      },
+      {
+        "lat": 50.12355647644229,
+        "lng": 115.77813742518327
+      }
+    ]
+  },
+  {
+    "id": "route_43",
+    "name": "santos-shanghai shipping route",
+    "from_port": "santos",
+    "to_port": "shanghai",
+    "distance_km": 8332,
+    "avg_transit_days": 24,
+    "cargo_volume_teu": 7862243,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -20.070715112535296,
+        "lng": 107.61148190011784
+      },
+      {
+        "lat": -48.16176237069649,
+        "lng": -6.25788988000636
+      }
+    ]
+  },
+  {
+    "id": "route_44",
+    "name": "durban-mumbai shipping route",
+    "from_port": "durban",
+    "to_port": "mumbai",
+    "distance_km": 6001,
+    "avg_transit_days": 15,
+    "cargo_volume_teu": 14911002,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -49.740482221466706,
+        "lng": -82.42347998539918
+      },
+      {
+        "lat": -39.53412630525302,
+        "lng": -149.89576299165986
+      }
+    ]
+  },
+  {
+    "id": "route_45",
+    "name": "rotterdam-longbeach shipping route",
+    "from_port": "rotterdam",
+    "to_port": "longbeach",
+    "distance_km": 5912,
+    "avg_transit_days": 34,
+    "cargo_volume_teu": 16218097,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -22.08548165487521,
+        "lng": 35.28449337410251
+      },
+      {
+        "lat": -24.106532797329542,
+        "lng": -133.3982228339051
+      }
+    ]
+  },
+  {
+    "id": "route_46",
+    "name": "dubai-mumbai shipping route",
+    "from_port": "dubai",
+    "to_port": "mumbai",
+    "distance_km": 11295,
+    "avg_transit_days": 20,
+    "cargo_volume_teu": 8943633,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 12.511606342930008,
+        "lng": 131.86524585041826
+      },
+      {
+        "lat": 34.09025345927209,
+        "lng": 104.0640654666098
+      }
+    ]
+  },
+  {
+    "id": "route_47",
+    "name": "longbeach-busan shipping route",
+    "from_port": "longbeach",
+    "to_port": "busan",
+    "distance_km": 9677,
+    "avg_transit_days": 32,
+    "cargo_volume_teu": 11308759,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 48.64193050435742,
+        "lng": -6.7506373378373326
+      },
+      {
+        "lat": 14.219776961513261,
+        "lng": -128.5816994809938
+      }
+    ]
+  },
+  {
+    "id": "route_48",
+    "name": "busan-newyork shipping route",
+    "from_port": "busan",
+    "to_port": "newyork",
+    "distance_km": 17989,
+    "avg_transit_days": 18,
+    "cargo_volume_teu": 18887671,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -17.758115550394443,
+        "lng": 63.863374442092834
+      },
+      {
+        "lat": 54.97900427809536,
+        "lng": 103.51022670945201
+      }
+    ]
+  },
+  {
+    "id": "route_49",
+    "name": "colombo-balboa shipping route",
+    "from_port": "colombo",
+    "to_port": "balboa",
+    "distance_km": 18068,
+    "avg_transit_days": 16,
+    "cargo_volume_teu": 22393738,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 32.552374071588886,
+        "lng": -35.48326393705011
+      },
+      {
+        "lat": 4.023918571234873,
+        "lng": 52.35985855834787
+      }
+    ]
+  },
+  {
+    "id": "route_50",
+    "name": "shanghai-colombo shipping route",
+    "from_port": "shanghai",
+    "to_port": "colombo",
+    "distance_km": 19096,
+    "avg_transit_days": 8,
+    "cargo_volume_teu": 7591806,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -25.711451571157077,
+        "lng": -67.25243123903674
+      },
+      {
+        "lat": 4.922975592312014,
+        "lng": 129.93303709221965
+      }
+    ]
+  },
+  {
+    "id": "route_51",
+    "name": "santos-losangeles shipping route",
+    "from_port": "santos",
+    "to_port": "losangeles",
+    "distance_km": 13654,
+    "avg_transit_days": 19,
+    "cargo_volume_teu": 6556030,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -36.13040712884657,
+        "lng": 65.02327207378985
+      },
+      {
+        "lat": 53.89199897316669,
+        "lng": 14.030687343915503
+      }
+    ]
+  },
+  {
+    "id": "route_52",
+    "name": "santos-dubai shipping route",
+    "from_port": "santos",
+    "to_port": "dubai",
+    "distance_km": 15786,
+    "avg_transit_days": 11,
+    "cargo_volume_teu": 19036383,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -51.162045439188866,
+        "lng": 16.716871242793815
+      },
+      {
+        "lat": -59.44979217416637,
+        "lng": 7.20200195516216
+      }
+    ]
+  },
+  {
+    "id": "route_53",
+    "name": "vancouver-manzanillo shipping route",
+    "from_port": "vancouver",
+    "to_port": "manzanillo",
+    "distance_km": 17218,
+    "avg_transit_days": 17,
+    "cargo_volume_teu": 17725768,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -55.31806398855405,
+        "lng": 136.840836007868
+      },
+      {
+        "lat": 1.766544680336679,
+        "lng": -39.10070210844998
+      }
+    ]
+  },
+  {
+    "id": "route_54",
+    "name": "losangeles-shanghai shipping route",
+    "from_port": "losangeles",
+    "to_port": "shanghai",
+    "distance_km": 12383,
+    "avg_transit_days": 21,
+    "cargo_volume_teu": 6452129,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 55.6433980371835,
+        "lng": 6.617609372379832
+      },
+      {
+        "lat": 2.6335881779129338,
+        "lng": -14.195371001495033
+      }
+    ]
+  },
+  {
+    "id": "route_55",
+    "name": "singapore-busan shipping route",
+    "from_port": "singapore",
+    "to_port": "busan",
+    "distance_km": 9629,
+    "avg_transit_days": 9,
+    "cargo_volume_teu": 5750437,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -43.879766037501575,
+        "lng": -60.503172207401064
+      },
+      {
+        "lat": 58.7420169658279,
+        "lng": 170.92698251523933
+      }
+    ]
+  },
+  {
+    "id": "route_56",
+    "name": "vancouver-singapore shipping route",
+    "from_port": "vancouver",
+    "to_port": "singapore",
+    "distance_km": 3506,
+    "avg_transit_days": 33,
+    "cargo_volume_teu": 13482728,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": -17.376711557865406,
+        "lng": -67.4906742490006
+      },
+      {
+        "lat": -35.072783273442,
+        "lng": -115.11179872361772
+      }
+    ]
+  },
+  {
+    "id": "route_57",
+    "name": "colombo-manzanillo shipping route",
+    "from_port": "colombo",
+    "to_port": "manzanillo",
+    "distance_km": 13366,
+    "avg_transit_days": 35,
+    "cargo_volume_teu": 4665513,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 32.586632981650496,
+        "lng": -141.04444243061513
+      },
+      {
+        "lat": -41.415511080441206,
+        "lng": 129.60940696411149
+      }
+    ]
+  },
+  {
+    "id": "route_58",
+    "name": "singapore-dubai shipping route",
+    "from_port": "singapore",
+    "to_port": "dubai",
+    "distance_km": 4237,
+    "avg_transit_days": 27,
+    "cargo_volume_teu": 22595295,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 57.472241274859925,
+        "lng": -6.310799011761048
+      },
+      {
+        "lat": -38.20666184952869,
+        "lng": -153.4593033949597
+      }
+    ]
+  },
+  {
+    "id": "route_59",
+    "name": "mumbai-dubai shipping route",
+    "from_port": "mumbai",
+    "to_port": "dubai",
+    "distance_km": 12607,
+    "avg_transit_days": 26,
+    "cargo_volume_teu": 18844488,
+    "risk_level": "operational",
+    "delay_days": 0,
+    "coordinates": [
+      {
+        "lat": 55.364631636681466,
+        "lng": -80.6266829575204
+      },
+      {
+        "lat": -59.455421501640096,
+        "lng": 154.7173440842016
+      }
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+[
+{"id":"oil_supply","name":"Global Oil Supply","sector":"energy"},
+{"id":"lng_supply","name":"Liquefied Natural Gas Supply","sector":"energy"},
+{"id":"gas_pipeline_network","name":"Gas Pipeline Network","sector":"energy"},
+{"id":"refining_capacity","name":"Oil Refining Capacity","sector":"energy"},
+{"id":"electricity_generation","name":"Electricity Generation","sector":"energy"},
+
+{"id":"fertilizer_production","name":"Fertilizer Production","sector":"agriculture"},
+{"id":"wheat_supply","name":"Global Wheat Supply","sector":"agriculture"},
+{"id":"corn_supply","name":"Global Corn Supply","sector":"agriculture"},
+{"id":"rice_supply","name":"Global Rice Supply","sector":"agriculture"},
+{"id":"food_prices","name":"Global Food Prices","sector":"economy"},
+
+{"id":"shipping_routes","name":"Global Shipping Routes","sector":"logistics"},
+{"id":"container_shipping","name":"Container Shipping","sector":"logistics"},
+{"id":"port_operations","name":"Port Operations","sector":"logistics"},
+{"id":"maritime_insurance","name":"Maritime Insurance","sector":"finance"},
+{"id":"trade_routes","name":"Global Trade Routes","sector":"logistics"},
+
+{"id":"semiconductor_supply","name":"Semiconductor Supply","sector":"industry"},
+{"id":"electronics_manufacturing","name":"Electronics Manufacturing","sector":"industry"},
+{"id":"automotive_production","name":"Automotive Production","sector":"industry"},
+
+{"id":"air_transport","name":"Air Transport","sector":"transport"},
+{"id":"rail_transport","name":"Rail Transport","sector":"transport"},
+{"id":"road_transport","name":"Road Transport","sector":"transport"},
+
+{"id":"commodity_prices","name":"Global Commodity Prices","sector":"economy"},
+{"id":"energy_prices","name":"Global Energy Prices","sector":"economy"},
+{"id":"inflation","name":"Inflation Rate","sector":"economy"},
+{"id":"stock_markets","name":"Global Stock Markets","sector":"finance"},
+{"id":"currency_volatility","name":"Currency Volatility","sector":"finance"},
+
+{"id":"tourism","name":"Global Tourism","sector":"services"},
+{"id":"aviation_fuel","name":"Aviation Fuel Supply","sector":"energy"},
+{"id":"consumer_confidence","name":"Consumer Confidence","sector":"economy"},
+{"id":"supply_chain_stability","name":"Supply Chain Stability","sector":"logistics"},
+{"id":"industrial_output","name":"Industrial Output","sector":"economy"},
+{"id":"construction_materials","name":"Construction Materials","sector":"industry"},
+{"id":"steel_production","name":"Steel Production","sector":"industry"},
+{"id":"rare_earth_supply","name":"Rare Earth Supply","sector":"industry"},
+{"id":"battery_supply","name":"Battery Supply","sector":"industry"},
+{"id":"renewable_energy","name":"Renewable Energy Production","sector":"energy"},
+{"id":"electric_vehicle_supply","name":"Electric Vehicle Supply Chain","sector":"industry"},
+{"id":"defense_spending","name":"Defense Spending","sector":"government"},
+{"id":"public_sentiment","name":"Public Sentiment","sector":"society"},
+{"id":"media_narratives","name":"Media Narratives","sector":"information"}
+]
